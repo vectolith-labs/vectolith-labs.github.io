@@ -1,9 +1,7 @@
 vectolith-labs.github.io
 =======================
 
-Mirror of https://github.com/ggml-org/ggml-org.github.io, maintained by
-Vectolith Labs (https://github.com/vectolith-labs).
+Maintained by [Vectolith Labs](https://github.com/vectolith-labs).
 
-Upstream does not ship a LICENSE file, so no licence is asserted here and
-none is granted beyond what upstream provides. All original authorship
-remains with the ggml-org contributors.
+This repository contains Vectolith Labs site content and tooling. Project
+ownership and current source are documented in the repository itself.
