@@ -2,86 +2,39 @@
 <html>
     <head>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-        <title>Vectolith Labs - ggml mirror</title>
-
+        <title>Vectolith Labs - native AI at the edge</title>
         <style>
-            #main {
-                margin-left: 10px;
-                margin-right: 10px;
-                margin-top: 40px;
-                margin-bottom: 40px;
-            }
-            body { 
-                max-width: 650px;
-                line-height: 1.2;
-                font-size: 16px;
-                margin: 0 auto;
-            }
-            p, li {
-                overflow-wrap: break-word;
-                word-wrap: break-word;
-                hyphens: auto;
-                text-align: justify;
-            }
-            p {
-                margin-top: 0.5em;
-                margin-bottom: 0.5em;
-            }
+            #main { margin: 40px 10px; }
+            body { max-width: 650px; line-height: 1.2; font-size: 16px; margin: 0 auto; }
+            p, li { overflow-wrap: break-word; word-wrap: break-word; hyphens: auto; text-align: justify; }
+            p { margin-top: 0.5em; margin-bottom: 0.5em; }
         </style>
     </head>
     <body>
         <div id="main">
             <p style="border:1px solid #999;padding:8px;font-size:14px;background:#f6f6f6;">
-                Mirror of <a href="https://ggml.ai">ggml.ai</a> / <a href="https://github.com/ggml-org/ggml-org.github.io">ggml-org.github.io</a>,
-                published by Vectolith Labs. Content &copy; the ggml authors. Not affiliated with or endorsed by ggml-org or Hugging Face.
+                Vectolith Labs develops native C++ inference and tensor tooling for local AI.
+                Source and release references are maintained in the Vectolith Labs repositories.
             </p>
-            <h3>GGML - AI at the edge</h3>
-
-            <p><a href="https://github.com/ggml-org/ggml"><b>ggml</b></a> is a tensor library for machine learning to enable large models and high performance on
-                commodity hardware. It is used by <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a> and
-                <a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a></p>
-
+            <h3>Vectolith Labs - AI at the edge</h3>
+            <p><a href="https://github.com/vectolith-labs/blud.cpp"><b>BLUD</b></a> is the native C++ runtime for local model inference, supported by the <a href="https://github.com/vectolith-labs/ggml"><b>ggml</b></a> tensor library and the <a href="https://github.com/vectolith-labs/ash-prime-GGUF">Ash Prime GGUF releases</a>.</p>
             <ul>
                 <li>Low-level cross-platform implementation</li>
-                <li>Integer quantization support</li>
-                <li>Broad hardware support</li>
-                <li>No third-party dependencies</li>
-                <li>Zero memory allocations during runtime</li>
+                <li>Native GGUF model loading</li>
+                <li>CPU-focused inference and sampling</li>
+                <li>Reproducible CMake builds</li>
+                <li>Local-first runtime operation</li>
             </ul>
-
-            <h4>The <a href="https://github.com/ggml-org/ggml"><b>ggml</b></a> way</h4>
-
+            <h4>The Vectolith Labs way</h4>
             <ul>
-                <li>
-                    <strong>Minimal</strong>
-                    <p>We like simplicity and aim to keep the codebase as small and as simple as possible</p>
-                </li>
-                <li>
-                    <strong>Open Core</strong>
-                    <p>The library and related projects are freely available under the MIT license. The development
-                        process is open and everyone is welcome to join. In the future we may choose to develop
-                        extensions that are licensed for commercial use</p>
-                </li>
-                <li>
-                    <strong>Explore and have fun!</strong>
-                    <p>We built <a href="https://github.com/ggml-org/ggml"><b>ggml</b></a> in the spirit of play.
-                        Contributors are encouraged to try crazy ideas, build wild demos, and push the edge of what’s
-                        possible</p>
-                </li>
+                <li><strong>Minimal</strong><p>Keep the runtime small, inspectable, and straightforward to build.</p></li>
+                <li><strong>Open engineering</strong><p>Build, test, and document the runtime in public Vectolith Labs repositories.</p></li>
+                <li><strong>Explore and have fun!</strong><p>Try local models, measure behavior, and push practical edge inference forward.</p></li>
             </ul>
-
             <h4>Contributing</h4>
-
-            <p>Join the development at <a href="https://github.com/ggml-org">ggml-org</a> on GitHub.
-
-            <h4>Company</h4>
-
-            <p><a href="https://ggml.ai">ggml.ai</a> is a company founded in 2023 by <a
-                  href="https://github.com/ggerganov">Georgi Gerganov</a> to support the development of <a
-                  href="https://github.com/ggml-org/ggml"><b>ggml</b></a>. <a href="https://nat.org">Nat Friedman</a>
-              and <a href="https://dcgross.com">Daniel Gross</a> provided the pre-seed funding. The company was
-              acquired by <a href="https://huggingface.co">Hugging Face</a> in 2026.</p>
+            <p>Join development through the <a href="https://github.com/vectolith-labs">Vectolith Labs repositories</a> on GitHub.</p>
+            <h4>Projects</h4>
+            <p>See <a href="https://github.com/vectolith-labs/blud.cpp">BLUD</a> for the runtime, <a href="https://github.com/vectolith-labs/ggml">ggml</a> for tensor primitives, and <a href="https://github.com/vectolith-labs/media">media</a> for presentation assets.</p>
         </div>
     </body>
 </html>
