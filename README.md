@@ -1,5 +1,5 @@
 # vectolith-labs.github.io
 
-Static site (llama.cpp / whisper.cpp demo + server-llm.sh).
+Static site for Vectolith Labs' native BLUD C++ inference demos and server tooling.
 
-Forked from https://github.com/ggml-org/ggml-org.github.io, original copyright retained (no LICENSE file in the upstream repo).
+All project references and links are maintained under [Vectolith Labs](https://github.com/vectolith-labs).
